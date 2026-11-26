@@ -19,8 +19,5 @@ flake:
     chmod 644 ./flake.nix
     nix fmt ./flake.nix
 
-iso:
-    rom build .#iso
-
 update *FLAKES: && addons
     nix flake update {{ FLAKES }}
