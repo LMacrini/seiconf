@@ -53,7 +53,7 @@
         enable = true;
         settings = {
           screencast = {
-            chooser_cmd = "${lib.getExe self'.packages.rofi} -dmenu -i";
+            chooser_cmd = lib.getExe self'.packages.tofi;
             chooser_type = "dmenu";
           };
         };
@@ -86,7 +86,7 @@
 
           toml = pkgs.formats.toml { };
 
-          launcher = "pkill rofi || rofi -show drun";
+          launcher = "pkill tofi || tofi-drun";
           sessionMenu = "wlogout";
         in
         {
@@ -136,7 +136,7 @@
             zenity
 
             self'.packages.kitty-system
-            self'.packages.rofi
+            self'.packages.tofi
             self'.packages.wlogout
 
             # redundant but technically i do use it
