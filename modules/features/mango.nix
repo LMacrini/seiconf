@@ -16,12 +16,12 @@
     "desktop"
     "hjem"
     "ly"
+    "swaybg"
     "swayidle"
     "swaync"
     "trash"
     "waybar"
     "wayland-pipewire-idle-inhibit"
-    "wpaperd"
   ];
 
   flake.aspects.mango.module =
