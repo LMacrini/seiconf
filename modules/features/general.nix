@@ -41,7 +41,6 @@
 
         programs = {
           command-not-found.enable = lib.mkForce false;
-          nix-index-database.comma.enable = true;
         };
 
         hjem.users.lioma = {
@@ -65,10 +64,6 @@
               };
             };
           xdg.config.files."direnv/lib/nix-direnv.sh".source = "${pkgs.nix-direnv}/share/nix-direnv/direnvrc";
-
-          environment.sessionVariables = {
-            COMMA_CACHING = 0; # i want it to ask me every time
-          };
 
           files.".XCompose".text = ''
             include "%L"
