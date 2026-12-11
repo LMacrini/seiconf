@@ -25,10 +25,10 @@
   };
   "bitwarden-password-manager" = buildMozillaXpiAddon {
     pname = "bitwarden-password-manager";
-    version = "2026.11.0";
+    version = "2026.11.1";
     addonId = "{446900e4-71c2-419f-a6a7-df9c091e268b}";
-    url = "https://addons.mozilla.org/firefox/downloads/file/5278513/bitwarden_password_manager-2026.11.0.xpi";
-    sha256 = "607d6433d9de151a4c51135ad9e70882460d0e0493a9b585f15a9848d5f10b97";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5382183/bitwarden_password_manager-2026.11.1.xpi";
+    sha256 = "ef8bf79f0deb003ff4b1a888327e4dc5122d4e6f8cc14e4920e8246266c815ee";
     meta = with lib; {
       homepage = "https://bitwarden.com";
       description = "Securely store, share, and autofill passwords and passkeys anywhere.";
@@ -123,10 +123,10 @@
   };
   "darkreader" = buildMozillaXpiAddon {
     pname = "darkreader";
-    version = "4.9.136";
+    version = "4.9.137";
     addonId = "addon@darkreader.org";
-    url = "https://addons.mozilla.org/firefox/downloads/file/5348824/darkreader-4.9.136.xpi";
-    sha256 = "56062910612e7dbc40420539a0b1b9e4b84b0997da5bc4e60e057dfaf0c1050c";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5370005/darkreader-4.9.137.xpi";
+    sha256 = "3706da506ffde8c9f1d4da6bf75b63652d2a2745a597675a598a2e01c397fe3d";
     meta = with lib; {
       homepage = "https://darkreader.org/";
       description = "Dark mode for every website. Take care of your eyes, use dark theme for night and daily browsing.";
@@ -144,10 +144,10 @@
   };
   "dearrow" = buildMozillaXpiAddon {
     pname = "dearrow";
-    version = "2.3.10";
+    version = "2.3.11";
     addonId = "deArrow@ajay.app";
-    url = "https://addons.mozilla.org/firefox/downloads/file/4897568/dearrow-2.3.10.xpi";
-    sha256 = "3151a51db8093746be646c041af3ead553e5de95fa4ebd5fae033e039e1056d1";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5397763/dearrow-2.3.11.xpi";
+    sha256 = "f3a644d54c0611118e2970aaee98530a408821a4f327a84d444806f0da158223";
     meta = with lib; {
       homepage = "https://dearrow.ajay.app";
       description = "Crowdsourcing titles and thumbnails to be descriptive and not sensational";
@@ -169,10 +169,10 @@
   };
   "decentraleyes" = buildMozillaXpiAddon {
     pname = "decentraleyes";
-    version = "3.0.2";
+    version = "3.0.3";
     addonId = "jid1-BoFifL9Vbdl2zQ@jetpack";
-    url = "https://addons.mozilla.org/firefox/downloads/file/4943310/decentraleyes-3.0.2.xpi";
-    sha256 = "e749d0d1985b579332b36aa00d43bd11c9e820b1375701657cf9aceedbb47581";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5366947/decentraleyes-3.0.3.xpi";
+    sha256 = "08e61692f6efa3cbaa786c87f47e3c0633ccc68b8bc36999ae2dc77545bacca0";
     meta = with lib; {
       homepage = "https://decentraleyes.org";
       description = "Protects you against tracking through \"free\", centralized, content delivery. It prevents a lot of requests from reaching networks like Google Hosted Libraries, and serves local files to keep sites from breaking. Complements regular content blockers.";
@@ -317,10 +317,10 @@
   };
   "refined-github-" = buildMozillaXpiAddon {
     pname = "refined-github-";
-    version = "26.11.6";
+    version = "26.12.12";
     addonId = "{a4c4eda4-fb84-4a84-b4a1-f7c1cbf2a1ad}";
-    url = "https://addons.mozilla.org/firefox/downloads/file/5216077/refined_github-26.11.6.xpi";
-    sha256 = "877286e8034e868ba79b325195dbd7ddea9726dcb326568f1c656d057ae83fff";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5392743/refined_github-26.12.12.xpi";
+    sha256 = "3890808f28b1cef2dfe1c0f90434a4bdd0f97b4dd0023fb6b42b2689a4dcd2d5";
     meta = with lib; {
       homepage = "https://github.com/refined-github/refined-github";
       description = "Simplifies the GitHub interface and adds many useful features.";
