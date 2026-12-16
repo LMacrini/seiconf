@@ -278,11 +278,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797342036,
-        "narHash": "sha256-yGkkZzrP9I46WADxFMzpRKeicFaXkC9ueXIQeNJ6450=",
+        "lastModified": 1797395752,
+        "narHash": "sha256-BPUmINYMb+2CHt5fjWqrcbdOh9HWJ9CMIXwXlBF8NSg=",
         "owner": "forkprince",
         "repo": "nur-packages",
-        "rev": "4d4d9b2889877bfa04daa33a0cfd6adb27317730",
+        "rev": "6cf7caa9b641f88d6dc4a1ccf75bed86127011ad",
         "type": "github"
       },
       "original": {

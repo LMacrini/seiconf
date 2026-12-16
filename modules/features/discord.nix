@@ -7,6 +7,7 @@
   flake.aspects.discord.module =
     {
       pkgs,
+      inputs',
       config,
       ...
     }:
@@ -18,7 +19,7 @@
         };
       };
 
-      equicord = pkgs.equicord.overrideAttrs (
+      equicord = inputs'.prince.packages.equicord.overrideAttrs (
         finalAttrs: _: {
           preBuild = ''
             mkdir ./src/userplugins
