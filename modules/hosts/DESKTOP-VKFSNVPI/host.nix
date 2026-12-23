@@ -185,6 +185,7 @@
         emacs-pgtk
         gearlever
         heroic
+        osu-lazer-bin
         prismlauncher
         protonplus
         qpwgraph
@@ -194,6 +195,7 @@
       hardware = {
         amdgpu.opencl.enable = true;
         amdgpu.initrd.enable = true;
+        opentabletdriver.enable = true;
       };
 
       networking.hostName = "DESKTOP-VKFSNVPI";
