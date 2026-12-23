@@ -25,10 +25,10 @@
   };
   "bitwarden-password-manager" = buildMozillaXpiAddon {
     pname = "bitwarden-password-manager";
-    version = "2026.11.1";
+    version = "2026.11.2";
     addonId = "{446900e4-71c2-419f-a6a7-df9c091e268b}";
-    url = "https://addons.mozilla.org/firefox/downloads/file/5382183/bitwarden_password_manager-2026.11.1.xpi";
-    sha256 = "ef8bf79f0deb003ff4b1a888327e4dc5122d4e6f8cc14e4920e8246266c815ee";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5423211/bitwarden_password_manager-2026.11.2.xpi";
+    sha256 = "c14295d6e4f72220ad9123eb4ea79e081292c8573b7cb35aaa08febdbb843448";
     meta = with lib; {
       homepage = "https://bitwarden.com";
       description = "Securely store, share, and autofill passwords and passkeys anywhere.";
@@ -123,10 +123,10 @@
   };
   "darkreader" = buildMozillaXpiAddon {
     pname = "darkreader";
-    version = "4.9.137";
+    version = "4.9.138";
     addonId = "addon@darkreader.org";
-    url = "https://addons.mozilla.org/firefox/downloads/file/5370005/darkreader-4.9.137.xpi";
-    sha256 = "3706da506ffde8c9f1d4da6bf75b63652d2a2745a597675a598a2e01c397fe3d";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5448875/darkreader-4.9.138.xpi";
+    sha256 = "a0dc9c656e3de2bdc1a99353bf7c0c4108b4d1ad2bee63d82b3af801e8c24394";
     meta = with lib; {
       homepage = "https://darkreader.org/";
       description = "Dark mode for every website. Take care of your eyes, use dark theme for night and daily browsing.";
@@ -144,10 +144,10 @@
   };
   "dearrow" = buildMozillaXpiAddon {
     pname = "dearrow";
-    version = "2.3.11";
+    version = "2.3.12";
     addonId = "deArrow@ajay.app";
-    url = "https://addons.mozilla.org/firefox/downloads/file/5397763/dearrow-2.3.11.xpi";
-    sha256 = "f3a644d54c0611118e2970aaee98530a408821a4f327a84d444806f0da158223";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5431401/dearrow-2.3.12.xpi";
+    sha256 = "404b48c58a45c00aaad4a3da48f81a500dc9d05fcf2f3a199532843f99b7d4e1";
     meta = with lib; {
       homepage = "https://dearrow.ajay.app";
       description = "Crowdsourcing titles and thumbnails to be descriptive and not sensational";
@@ -422,10 +422,10 @@
   };
   "styl-us" = buildMozillaXpiAddon {
     pname = "styl-us";
-    version = "2.4.19";
+    version = "2.4.20";
     addonId = "{7a7a4a92-a2a0-41d1-9fd7-1e92480d612d}";
-    url = "https://addons.mozilla.org/firefox/downloads/file/5307848/styl_us-2.4.19.xpi";
-    sha256 = "3261b7482ff352783138221387ad9495b3d8d3ddb90ccb99454a0fcd3f47941f";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5439920/styl_us-2.4.20.xpi";
+    sha256 = "1cd88ede475ce540cd8bbbea027e1a82b03384d4d761f8d03f47b33d0cef632f";
     meta = with lib; {
       homepage = "https://add0n.com/stylus.html";
       description = "Redesign your favorite websites with Stylus, an actively developed and community driven userstyles manager. Easily install custom themes from popular online repositories, or create, edit, and manage your own personalized CSS stylesheets.";
@@ -466,10 +466,10 @@
   };
   "ublock-origin" = buildMozillaXpiAddon {
     pname = "ublock-origin";
-    version = "1.77.4";
+    version = "1.78.0";
     addonId = "uBlock0@raymondhill.net";
-    url = "https://addons.mozilla.org/firefox/downloads/file/5316374/ublock_origin-1.77.4.xpi";
-    sha256 = "5ffd52b863d5a02a639423e90252f7a7f8866c5599e360970f4d1f69dfc4b74a";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5440433/ublock_origin-1.78.0.xpi";
+    sha256 = "47351e2b1a14e7843153a2b8a7dc16d58b9152348abbf81562b631c818d06c2d";
     meta = with lib; {
       homepage = "https://github.com/gorhill/uBlock#ublock-origin";
       description = "Finally, an efficient wide-spectrum content blocker. Easy on CPU and memory.";
@@ -617,10 +617,10 @@
   };
   "youtube-tweaks" = buildMozillaXpiAddon {
     pname = "youtube-tweaks";
-    version = "2026.10.26";
+    version = "2026.12.19";
     addonId = "{d867162c-4c38-4c5f-aca4-db6a6592d7da}";
-    url = "https://addons.mozilla.org/firefox/downloads/file/5170763/youtube_tweaks-2026.10.26.xpi";
-    sha256 = "b34b217d1448bb125a0c021fd7a5dd62743bbd598c1ba909d6e861dc374c7296";
+    url = "https://addons.mozilla.org/firefox/downloads/file/5433935/youtube_tweaks-2026.12.19.xpi";
+    sha256 = "a93dab6f75008880552f2e9698856fc70696769f50d86ae4bd5c97410f207ed4";
     meta = with lib; {
       homepage = "https://github.com/pedrosouu/yt-tweaks";
       description = "A collection of tweaks for hiding Shorts, disabling 'Video paused. Continue watching?', changing the number of videos per row and more!";

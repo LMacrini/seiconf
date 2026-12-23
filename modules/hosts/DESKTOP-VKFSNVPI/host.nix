@@ -36,16 +36,9 @@
       ...
     }:
     let
-      anime-games-launcher = inputs.wrappers.lib.evalPackage (
-        { wlib, ... }: {
-          imports = [ wlib.modules.default ];
-          inherit pkgs;
-          package = inputs'.anime-games.packages.default;
-          runtimePkgs = [
-            pkgs.python3
-          ];
-        }
-      );
+      anime-games-launcher = inputs'.anime-games.packages.default.override {
+        inherit (pkgs) steam-run;
+      };
     in
     {
       preferences = {
